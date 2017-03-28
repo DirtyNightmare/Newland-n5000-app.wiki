@@ -3,6 +3,11 @@ com.zltd.decoder
 java.lang.Object 
 com.zltd.decoder.DecoderManager 
 
+
+public class DecoderManager
+extends java.lang.Object
+Provide Decoder API to application
+
 ## Nested Class Summary
 | Modifier and Type  | Class and Description |
 | ------------- | ------------- |
@@ -51,7 +56,7 @@ com.zltd.decoder.DecoderManager
 | equals, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait |
 
 com.zltd.decoder
-## Interface DecoderManager.IDecoderStatusListener
+# Interface DecoderManager.IDecoderStatusListener
 Enclosing class:
 `DecoderManager`
 public static interface DecoderManager.IDecoderStatusListener

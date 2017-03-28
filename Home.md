@@ -16,5 +16,9 @@ com.zltd.decoder.DecoderManager
 ## Method Summary
 | Modifier and Type  | Class and Description |
 | ------------------------------ | ---------------------------------------- |
-| void  | `addDecoderStatusListener(DecoderManager.IDecoderStatusListener listener)` Register decoder listener to listen decode result |
+| void  | `addDecoderStatusListener(DecoderManager.IDecoderStatusListener listener)` 
+Register decoder listener to listen decode result |
 | int| `connectDecoderSRV()` Connect to decoder server,ready for scanning. |
+| int| `continuousShoot() ` Execute continuous shoot scanning. |
+| int| `disconnectDecoderSRV()  ` disconnect from decoder server,quit from scanning |
+| int| `disconnectDecoderSRV()  ` disconnect from decoder server,quit from scanning |

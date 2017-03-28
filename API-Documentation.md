@@ -50,7 +50,7 @@ Provide Decoder API to application
 | int| `stopContinuousShoot()`Execute stop continuous shoot scanning.|
 | void| `stopDecode()`stop decoding in decode server|
 | int| `stopShootImmediately() `Execute stop shoot scanning|
-## 
+***
 | Methods inherited from class java.lang.Object | 
 | ------------- | 
 | equals, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait |

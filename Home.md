@@ -29,3 +29,22 @@ com.zltd.decoder.DecoderManager
 | int| `getScanMode()    ` Get scan mode of scanner settings|
 | boolean| `getScannerEnable()    ` Get scanner enabled/disabled, not implement now|
 | int| `getScanSceneMode()    ` Get scan scene mode of scanner settings|
+| boolean| `isContinuousShootState()` If decode server in continuous shoot state|
+| boolean| `isInKeyShoot() ` if in key shooting state|
+| boolean| `isKeyShootEnabled()  ` key shoot enabled|
+| int| `keyShoot ` (boolean on) Execute key shoot scanning|
+| int| `quitWithReason` (int on) Execute quit scanning|
+| void| `removeDecoderStatusListener`(`DecoderManager.IDecoderStatusListener` listener) Unregister decoder listener, not listen decode result|
+| void| `setDataTransferType`(int transferType) Set scanning result data transfer type|
+| void| `setFlashMode`(int mode) Set flash light mode of scanning settings|
+| void| `setScanEfficientMode`(int mode) Set scan efficient mode of scanner settings|
+| void| `setScanMode`(int mode) Set scan mode of scanner settings|
+| void| `setScannerEnable`(boolean enable) Enable/disable scanner, not implement now|
+| void| `setScanSceneMode`(int mode) Set scan scene mode of scanner settings|
+| int| `singleShoot()`Execute single shoot scanning|
+| int| `stopContinuousShoot()`Execute stop continuous shoot scanning.|
+| void| `stopDecode()`stop decoding in decode server|
+| int| `stopShootImmediately() `Execute stop shoot scanning|
+| Methods inherited from class java.lang.Object | 
+| ------------- | 
+| equals, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait |

@@ -3,6 +3,7 @@ com.zltd.decoder
 java.lang.Object 
 com.zltd.decoder.DecoderManager 
 
+***
 
 public class DecoderManager
 extends java.lang.Object
@@ -57,9 +58,13 @@ Provide Decoder API to application
 
 com.zltd.decoder
 # Interface DecoderManager.IDecoderStatusListener
-Enclosing class:
-`DecoderManager`
+
+***
+
+Enclosing class:`DecoderManager`
+
 public static interface DecoderManager.IDecoderStatusListener
+
 Listener interface for handling a decode result from the Decoder API,application should register the listener to monitor the decoder result from decode server
 ## Method Summary
 | Modifier and Type  | Class and Description |

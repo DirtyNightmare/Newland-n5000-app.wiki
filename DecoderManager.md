@@ -55,3 +55,9 @@ Provide Decoder API to application
 | Methods inherited from class java.lang.Object | 
 | ------------- | 
 | equals, getClass, hashCode, notify, notifyAll, toString, wait, wait, wait |
+
+## Uses of DecoderManager in com.zltd.decoder
+## Field Summary
+| Modifier and Type  | Class and Description |
+| ------------- | ------------- |
+| static DecoderManager  | `DecoderManager.getInstance() ` Gets an instance of the scanner manager |
